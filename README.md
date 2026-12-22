@@ -1,4 +1,10 @@
-![Free Pack 01 downloads](https://img.shields.io/github/downloads/DM02Rbx/studded-animals/v1.1/total?style=for-the-badge&label=downloads&color=ff9a3c)
+# Studded animals for Roblox
+
+![Studded animals: Free Pack 01](githubfront.jpg)
+
+## [⬇ DOWNLOAD FREE PACK 01](https://github.com/DM02Rbx/studded-animals/releases/download/v1.1/Studded_Animals_Free_Pack_01.zip)
+
+![Downloads](https://img.shields.io/github/downloads/DM02Rbx/studded-animals/total?style=for-the-badge&label=total%20downloads&color=ff9a3c)
 
 **5 free low poly animals for Roblox, rigged and animated. Pack is updated every week with new models.**
 
@@ -9,9 +15,6 @@
 | Gorilla King | 4,995 | 20 | 12 s |
 | Magma Smilodon | 3,945 | 23 | 8 s |
 | Venom Platypus | 4,994 | 17 | 10 s |
-
-### Download
-Click **Studded_Animals_Free_Pack_01.zip** under **Assets** below (not "Source code").
 
 ### Inside the zip
 - One folder per animal: the Blender file (model, bones, idle animation), its reference sheet and a README to bring it into Roblox Studio
