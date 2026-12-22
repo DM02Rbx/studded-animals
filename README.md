@@ -1,6 +1,6 @@
 ![Free Pack 01 downloads](https://img.shields.io/github/downloads/DM02Rbx/studded-animals/v1.1/total?style=for-the-badge&label=downloads&color=ff9a3c)
 
-**5 free low poly animals for Roblox, rigged and animated.**
+**5 free low poly animals for Roblox, rigged and animated. Pack is updated every week with new models.**
 
 | Animal | Triangles | Bones | Idle |
 |---|---|---|---|
